@@ -207,7 +207,18 @@ img { max-width: 100%; display: block; }
     -webkit-text-fill-color: #ffffff !important;
 }
 
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    /* HERO HEADLINE */
+
+.hero-headline {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 16px 0;
+    color: #ffffff;
+}
+
+.hero-headline span {
+    color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
 }
