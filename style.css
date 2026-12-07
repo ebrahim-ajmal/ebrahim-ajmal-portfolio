@@ -208,6 +208,14 @@ img { max-width: 100%; display: block; }
         #3b82f6,
         #06b6d4
     );
+  /* Make complete hero heading white */
+
+.hero-headline,
+.hero-headline span {
+    color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
 
     -webkit-background-clip: text;
     background-clip: text;
