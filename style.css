@@ -202,16 +202,6 @@ img { max-width: 100%; display: block; }
 }
 
 .hero-headline span {
-    background: linear-gradient(
-        90deg,
-        #8b5cf6,
-        #3b82f6,
-        #06b6d4
-    );
-  /* Make complete hero heading white */
-
-.hero-headline,
-.hero-headline span {
     color: #ffffff !important;
     background: none !important;
     -webkit-text-fill-color: #ffffff !important;
